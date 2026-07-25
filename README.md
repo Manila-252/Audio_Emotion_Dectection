@@ -235,31 +235,17 @@ Most importantly, this experience strengthened my understanding of designing com
    University of Toronto.
    https://tspace.library.utoronto.ca/
 
----
-
-## Speech Emotion Recognition
-
 3. El Ayadi, M., Kamel, M. S., & Karray, F. (2011). **Survey on Speech Emotion Recognition: Features, Classification Schemes, and Databases.** Pattern Recognition, 44(3), 572–587.
    https://doi.org/10.1016/j.patcog.2010.09.020
 
 4. Schuller, B. W. (2018). **Speech Emotion Recognition: Two Decades in a Nutshell, Benchmarks, and Ongoing Trends.** Communications of the ACM.
    https://doi.org/10.1145/3129340
 
----
-
-## Feature Engineering & Signal Processing
-
 5. Davis, S., & Mermelstein, P. (1980). **Comparison of Parametric Representations for Monosyllabic Word Recognition in Continuously Spoken Sentences.** IEEE Transactions on Acoustics, Speech, and Signal Processing.
-
-*This landmark paper introduced Mel-Frequency Cepstral Coefficients (MFCCs), one of the most widely used acoustic features in speech processing.*
 
 6. McFee, B., Raffel, C., Liang, D., Ellis, D. P. W., McVicar, M., Battenberg, E., & Nieto, O. (2015). **librosa: Audio and Music Signal Analysis in Python.**
    Proceedings of the 14th Python in Science Conference.
    https://doi.org/10.25080/Majora-7b98e3ed-003
-
----
-
-## Deep Learning
 
 7. Goodfellow, I., Bengio, Y., & Courville, A. (2016). **Deep Learning.**
    MIT Press.
@@ -268,10 +254,6 @@ Most importantly, this experience strengthened my understanding of designing com
 8. LeCun, Y., Bengio, Y., & Hinton, G. (2015). **Deep Learning.**
    Nature, 521, 436–444.
    https://doi.org/10.1038/nature14539
-
----
-
-## Related Research
 
 9. Recognition of Emotions in Speech Using Convolutional Neural Networks on Different Datasets.
    Electronics, MDPI, 2022.
