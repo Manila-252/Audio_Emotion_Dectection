@@ -224,11 +224,61 @@ Most importantly, this experience strengthened my understanding of designing com
 ```
 
 ---
-
 # References
 
-- CREMA-D: Crowd-sourced Emotional Multimodal Actors Dataset
-- Toronto Emotional Speech Set (TESS)
-- Librosa Documentation
-- TensorFlow Documentation
-- Goodfellow, Bengio & Courville — *Deep Learning*
+## Datasets
+
+1. Cao, H., Cooper, D. G., Keutmann, M. K., Gur, R. C., Nenkova, A., & Verma, R. (2014). **CREMA-D: Crowd-Sourced Emotional Multimodal Actors Dataset.** IEEE Transactions on Affective Computing.
+   https://doi.org/10.1109/TAFFC.2014.2336244
+
+2. Pichora-Fuller, M. K., & Dupuis, K. (2020). **Toronto Emotional Speech Set (TESS).**
+   University of Toronto.
+   https://tspace.library.utoronto.ca/
+
+---
+
+## Speech Emotion Recognition
+
+3. El Ayadi, M., Kamel, M. S., & Karray, F. (2011). **Survey on Speech Emotion Recognition: Features, Classification Schemes, and Databases.** Pattern Recognition, 44(3), 572–587.
+   https://doi.org/10.1016/j.patcog.2010.09.020
+
+4. Schuller, B. W. (2018). **Speech Emotion Recognition: Two Decades in a Nutshell, Benchmarks, and Ongoing Trends.** Communications of the ACM.
+   https://doi.org/10.1145/3129340
+
+---
+
+## Feature Engineering & Signal Processing
+
+5. Davis, S., & Mermelstein, P. (1980). **Comparison of Parametric Representations for Monosyllabic Word Recognition in Continuously Spoken Sentences.** IEEE Transactions on Acoustics, Speech, and Signal Processing.
+
+*This landmark paper introduced Mel-Frequency Cepstral Coefficients (MFCCs), one of the most widely used acoustic features in speech processing.*
+
+6. McFee, B., Raffel, C., Liang, D., Ellis, D. P. W., McVicar, M., Battenberg, E., & Nieto, O. (2015). **librosa: Audio and Music Signal Analysis in Python.**
+   Proceedings of the 14th Python in Science Conference.
+   https://doi.org/10.25080/Majora-7b98e3ed-003
+
+---
+
+## Deep Learning
+
+7. Goodfellow, I., Bengio, Y., & Courville, A. (2016). **Deep Learning.**
+   MIT Press.
+   https://www.deeplearningbook.org/
+
+8. LeCun, Y., Bengio, Y., & Hinton, G. (2015). **Deep Learning.**
+   Nature, 521, 436–444.
+   https://doi.org/10.1038/nature14539
+
+---
+
+## Related Research
+
+9. Recognition of Emotions in Speech Using Convolutional Neural Networks on Different Datasets.
+   Electronics, MDPI, 2022.
+   https://doi.org/10.3390/electronics11223831
+   *(Demonstrates CNN-based speech emotion recognition using datasets including CREMA-D and TESS.)* :contentReference[oaicite:0]{index=0}
+
+10. Speech Emotion Recognition Based on Multi-Dimensional Feature Extraction and Multi-Scale Feature Fusion.
+    Applied Acoustics, 2023.
+    https://doi.org/10.1016/j.apacoust.2023.109392
+    *(Explores MFCC-based feature extraction and convolutional neural networks for speech emotion recognition.)* :contentReference[oaicite:1]{index=1}
