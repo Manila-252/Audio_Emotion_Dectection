@@ -226,8 +226,6 @@ Most importantly, this experience strengthened my understanding of designing com
 ---
 # References
 
-## Datasets
-
 1. Cao, H., Cooper, D. G., Keutmann, M. K., Gur, R. C., Nenkova, A., & Verma, R. (2014). **CREMA-D: Crowd-Sourced Emotional Multimodal Actors Dataset.** IEEE Transactions on Affective Computing.
    https://doi.org/10.1109/TAFFC.2014.2336244
 
